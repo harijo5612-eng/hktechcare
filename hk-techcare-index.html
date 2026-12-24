@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HK TechCare | Computer & Mobile Service</title>
+<meta name="description" content="HK TechCare - Laptop, Desktop, Printer and Mobile service with on-site support in T. Nagar, Chennai.">
+<meta name="google-site-verification" content="Gu26QsTjXCJHjzFWs1juqFzvr8sNT7lVZdA7PI4joTw">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#f5f7fb;color:#172033;line-height:1.6}
+header{background:#09111f;color:#fff;padding:16px 6%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10}
+.logo{font-size:25px;font-weight:800}.logo span{color:#29b6f6}
+nav a{color:#fff;text-decoration:none;margin-left:18px;font-size:14px}
+.hero{padding:70px 6%;text-align:center;color:#fff;background:linear-gradient(135deg,#07111f,#12446e)}
+.hero h1{font-size:42px;margin-bottom:10px}.hero h1 span{color:#29b6f6}
+.hero p{max-width:720px;margin:auto;color:#dce9f5;font-size:18px}
+.buttons{margin-top:25px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 20px;border:0;border-radius:9px;text-decoration:none;font-weight:bold;cursor:pointer;font-size:15px}
+.call{background:#29b6f6;color:#06101d}.wa{background:#20c76a;color:#fff}
+section{max-width:1200px;margin:auto;padding:48px 6%}
+.title{text-align:center;margin-bottom:26px}.title h2{font-size:29px}.title p{color:#667085}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card,.panel{background:#fff;padding:24px;border-radius:15px;border:1px solid #e7ebf0;box-shadow:0 7px 22px #0000000d}
+.icon{font-size:38px;margin-bottom:8px}.card h3{margin-bottom:8px}
+.about{background:#fff;border-radius:16px;padding:30px;border:1px solid #e7ebf0}
+.contact{max-width:none;background:#09111f;color:#fff}.contact-inner{max-width:1100px;margin:auto;text-align:center}
+.contact a{color:#29b6f6;text-decoration:none}.contact .title p{color:#cbd5e1}
+footer{background:#050a12;color:#b9c2cf;text-align:center;padding:18px;font-size:13px}
+.app-section{padding-top:30px}
+.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.field{display:flex;flex-direction:column;gap:6px}.field.full{grid-column:1/-1}
+label{font-weight:700;font-size:14px}
+input,select,textarea{width:100%;padding:12px;border:1px solid #cbd5e1;border-radius:8px;font:inherit;background:#fff;color:#172033}
+textarea{min-height:95px;resize:vertical}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.primary{background:#0878bd;color:white}.secondary{background:#e8eef5;color:#172033}.danger{background:#b42318;color:white}
+.muted{color:#667085;font-size:14px}.hidden{display:none!important}
+.notice{padding:12px 14px;border-radius:9px;margin:12px 0;background:#eaf5ff;color:#12446e}
+.error{background:#fff0f0;color:#a12626}.success{background:#eaf8ef;color:#176b36}
+.row-between{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.booking{border:1px solid #e2e8f0;border-radius:12px;padding:16px;margin-top:13px;background:#fff}
+.booking h3{margin-bottom:6px}.status{display:inline-block;padding:4px 10px;border-radius:20px;background:#e8f2ff;color:#14548a;font-size:12px;font-weight:700}
+.booking small{color:#667085}.booking p{margin:5px 0;overflow-wrap:anywhere}
+hr{border:0;border-top:1px solid #e5eaf0;margin:18px 0}
+#authArea,#bookingArea,#myBookingsArea,#adminArea{scroll-margin-top:85px}
+footer a{color:#29b6f6}
+@media(max-width:800px){.grid{grid-template-columns:repeat(2,1fr)}nav{display:none}.hero h1{font-size:34px}}
+@media(max-width:600px){.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}}
+@media(max-width:500px){.grid{grid-template-columns:1fr}.hero{padding:55px 5%}.hero h1{font-size:30px}section{padding:38px 5%}.card,.panel{padding:19px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">HK <span>TechCare</span></div>
+  <nav><a href="#services">Services</a><a href="#about">About</a><a href="#authArea">Login</a><a href="#bookingArea">Book Service</a><a href="#contact">Contact</a></nav>
+</header>
+
+<div class="hero">
+  <h1>Professional <span>TechCare</span> Service</h1>
+  <p>Laptop, Desktop, Printer & Mobile service with reliable on-site support in T. Nagar, Chennai.</p>
+  <div class="buttons">
+    <a class="btn call" href="tel:+919940444411">📞 Call Now</a>
+    <a class="btn wa" href="https://wa.me/919940444411" target="_blank" rel="noopener">💬 WhatsApp</a>
+    <a class="btn primary" href="#bookingArea">Book a Service</a>
+  </div>
+</div>
+
+<section id="services">
+  <div class="title"><h2>Our Services</h2><p>Reliable repair and technical support for your devices.</p></div>
+  <div class="grid">
+    <div class="card"><div class="icon">💻</div><h3>Laptop Service</h3><p>Hardware, software, display, charging, keyboard, battery and motherboard service.</p></div>
+    <div class="card"><div class="icon">🖥️</div><h3>Desktop Service</h3><p>Desktop troubleshooting, upgrades, Windows installation and hardware support.</p></div>
+    <div class="card"><div class="icon">🖨️</div><h3>Printer Service</h3><p>Printer sales, repair, maintenance and technical troubleshooting.</p></div>
+    <div class="card"><div class="icon">📱</div><h3>Mobile Service</h3><p>Mobile hardware and software troubleshooting and service support.</p></div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="title"><h2>Why HK TechCare?</h2></div>
+  <div class="about">
+    <p><strong>HK TechCare</strong> provides professional computer and electronic device service with clear communication, reliable troubleshooting and convenient on-site support.</p><br>
+    <p>📍 Service Area: <strong>T. Nagar, Chennai</strong><br>🔧 On-site Service Available<br>📞 <a href="tel:+919940444411">9940444411</a><br>📧 <a href="mailto:hktechcare@gmail.com">hktechcare@gmail.com</a></p>
+  </div>
+</section>
+
+<section class="app-section" id="authArea">
+  <div class="title"><h2>Customer Account</h2><p>Create an account or sign in to book and track your service.</p></div>
+  <div class="panel">
+    <div id="authMessage" class="notice hidden" role="status"></div>
+    <div id="authForms">
+      <div class="form-grid">
+        <div class="field"><label for="registerName">Full Name</label><input id="registerName" autocomplete="name" placeholder="Your name"></div>
+        <div class="field"><label for="registerPhone">Mobile Number</label><input id="registerPhone" type="tel" autocomplete="tel" placeholder="10-digit mobile number"></div>
+        <div class="field"><label for="registerEmail">Email</label><input id="registerEmail" type="email" autocomplete="email" placeholder="name@example.com"></div>
+        <div class="field"><label for="registerPassword">Password</label><input id="registerPassword" type="password" autocomplete="new-password" placeholder="At least 6 characters"></div>
+      </div>
+      <div class="actions">
+        <button class="btn primary" id="registerBtn" type="button">Create Account</button>
+      </div>
+      <hr>
+      <div class="form-grid">
+        <div class="field"><label for="loginEmail">Email</label><input id="loginEmail" type="email" autocomplete="username" placeholder="Your registered email"></div>
+        <div class="field"><label for="loginPassword">Password</label><input id="loginPassword" type="password" autocomplete="current-password" placeholder="Your password"></div>
+      </div>
+      <div class="actions">
+        <button class="btn primary" id="loginBtn" type="button">Customer / Admin Login</button>
+        <button class="btn secondary" id="resetPasswordBtn" type="button">Forgot Password</button>
+      </div>
+      <p class="muted" style="margin-top:12px">Already registered? Sign in above. Admin access is checked securely by the Firestore rules and your configured Admin UID.</p>
+    </div>
+    <div id="signedInArea" class="hidden">
+      <div class="row-between">
+        <div><strong id="signedInName">Signed in</strong><p class="muted" id="signedInEmail"></p></div>
+        <button class="btn secondary" id="logoutBtn" type="button">Logout</button>
+      </div>
+      <p id="roleMessage" class="notice" style="margin-top:14px"></p>
+    </div>
+  </div>
+</section>
+
+<section class="app-section hidden" id="bookingArea">
+  <div class="title"><h2>Book a Service</h2><p>Tell us about your device and the issue.</p></div>
+  <div class="panel">
+    <div id="bookingMessage" class="notice hidden" role="status"></div>
+    <form id="bookingForm">
+      <div class="form-grid">
+        <div class="field"><label for="customerName">Customer Name</label><input id="customerName" required maxlength="80"></div>
+        <div class="field"><label for="customerPhone">Mobile Number</label><input id="customerPhone" type="tel" required maxlength="15"></div>
+        <div class="field"><label for="deviceType">Device Type</label><select id="deviceType" required><option value="">Select device</option><option>Laptop</option><option>Desktop</option><option>Printer</option><option>Mobile</option><option>Other</option></select></div>
+        <div class="field"><label for="serviceType">Service Required</label><select id="serviceType" required><option value="">Select service</option><option>Hardware Service</option><option>Software / Windows</option><option>Printer Service</option><option>Upgrade (SSD / RAM)</option><option>Network / Setup</option><option>Data Backup / Recovery</option><option>Other</option></select></div>
+        <div class="field full"><label for="issueDescription">Issue Description</label><textarea id="issueDescription" required maxlength="1200" placeholder="Describe the problem..."></textarea></div>
+        <div class="field full"><label for="serviceAddress">Service Address</label><textarea id="serviceAddress" required maxlength="500" placeholder="House / Street / Area / City"></textarea></div>
+        <div class="field"><label for="preferredDate">Preferred Date</label><input id="preferredDate" type="date" required></div>
+        <div class="field"><label for="preferredTime">Preferred Time</label><select id="preferredTime" required><option value="">Select time</option><option>09:00 AM - 11:00 AM</option><option>11:00 AM - 01:00 PM</option><option>02:00 PM - 04:00 PM</option><option>04:00 PM - 06:00 PM</option></select></div>
+      </div>
+      <div class="actions"><button class="btn primary" id="submitBookingBtn" type="submit">Submit Booking</button></div>
+    </form>
+  </div>
+</section>
+
+<section class="app-section hidden" id="myBookingsArea">
+  <div class="title"><h2>My Bookings</h2><p>View your service requests and current status.</p></div>
+  <div class="panel">
+    <div class="row-between"><p class="muted">Your bookings are private to your account.</p><button class="btn secondary" id="refreshBookingsBtn" type="button">Refresh</button></div>
+    <div id="myBookingsList"><p class="muted">Loading bookings...</p></div>
+  </div>
+</section>
+
+<section class="app-section hidden" id="adminArea">
+  <div class="title"><h2>Admin Dashboard</h2><p>Manage customer service requests.</p></div>
+  <div class="panel">
+    <div class="row-between"><p class="muted">Admin-only view.</p><button class="btn secondary" id="refreshAdminBtn" type="button">Refresh All Bookings</button></div>
+    <div id="adminMessage" class="notice hidden" role="status"></div>
+    <div id="adminBookingsList"><p class="muted">Loading...</p></div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="contact-inner">
+    <div class="title"><h2>Contact HK TechCare</h2><p>Need a service? Get in touch with us.</p></div>
+    <p>📞 <a href="tel:+919940444411">9940444411</a></p>
+    <p>📧 <a href="mailto:hktechcare@gmail.com">hktechcare@gmail.com</a></p>
+    <p>📍 T. Nagar, Chennai</p>
+    <div class="buttons">
+      <a class="btn call" href="tel:+919940444411">Call HK TechCare</a>
+      <a class="btn wa" href="https://wa.me/919940444411" target="_blank" rel="noopener">WhatsApp Us</a>
+    </div>
+  </div>
+</section>
+<footer>© 2026 HK TechCare. All Rights Reserved.</footer>
+
+<!-- Firebase compat SDKs: plain HTML integration; no build tools required. -->
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
+<script>
+(function () {
+  "use strict";
+
+  const firebaseConfig = {
+    apiKey: "AIzaSyC_xjvUys445d4bdKum7aZTTR6jiXss20s",
+    authDomain: "hk-techcare-app.firebaseapp.com",
+    projectId: "hk-techcare-app",
+    storageBucket: "hk-techcare-app.firebasestorage.app",
+    messagingSenderId: "825890757002",
+    appId: "1:825890757002:web:c1e623c46ab8773f9f5073",
+    measurementId: "G-0BF4GDFT6N"
+  };
+
+  const ADMIN_UID = "M06l6xThbnan2kzvLE8twkvz9rs2";
+  const STATUS_OPTIONS = ["New", "Assigned", "In Progress", "Waiting for Parts", "Completed", "Cancelled"];
+  const $ = (id) => document.getElementById(id);
+
+  function showMessage(id, message, type) {
+    const el = $(id);
+    el.textContent = message;
+    el.className = "notice" + (type ? " " + type : "");
+    el.classList.remove("hidden");
+  }
+  function hideMessage(id) { $(id).classList.add("hidden"); }
+  function friendlyError(error) {
+    const code = error && error.code ? error.code : "";
+    const messages = {
+      "auth/email-already-in-use": "இந்த Email ஏற்கனவே பதிவு செய்யப்பட்டுள்ளது. Login செய்யுங்கள்.",
+      "auth/invalid-email": "சரியான Email முகவரியை உள்ளிடுங்கள்.",
+      "auth/weak-password": "Password குறைந்தது 6 எழுத்துகள் இருக்க வேண்டும்.",
+      "auth/user-not-found": "இந்த Email-ல் account இல்லை. முதலில் Register செய்யுங்கள்.",
+      "auth/wrong-password": "Password தவறாக உள்ளது.",
+      "auth/invalid-credential": "Email அல்லது Password சரிபார்க்கவும்.",
+      "auth/too-many-requests": "பலமுறை முயற்சி செய்துள்ளீர்கள். சிறிது நேரம் கழித்து முயற்சி செய்யுங்கள்.",
+      "permission-denied": "Firebase Rules அனுமதி மறுத்தது. Rules மற்றும் Admin UID சரிபார்க்க வேண்டும்.",
+      "unavailable": "Internet அல்லது Firebase connection சரிபார்க்கவும்."
+    };
+    return messages[code] || (error && error.message ? error.message : "ஏதோ பிழை ஏற்பட்டது. மீண்டும் முயற்சி செய்யுங்கள்.");
+  }
+
+  if (!window.firebase) {
+    showMessage("authMessage", "Firebase SDK load ஆகவில்லை. Internet connection சரிபார்த்து page refresh செய்யுங்கள்.", "error");
+    return;
+  }
+
+  if (!firebase.apps.length) firebase.initializeApp(firebaseConfig);
+  const auth = firebase.auth();
+  const db = firebase.firestore();
+  let currentUser = null;
+  let profile = null;
+
+  function toggle(el, visible) { $(el).classList.toggle("hidden", !visible); }
+  function setSignedInUI(user, userProfile) {
+    toggle("authForms", !user);
+    toggle("signedInArea", !!user);
+    toggle("bookingArea", !!user);
+    toggle("myBookingsArea", !!user);
+    toggle("adminArea", !!user && user.uid === ADMIN_UID);
+    if (!user) return;
+    $("signedInName").textContent = (userProfile && userProfile.name) || user.displayName || "Signed in";
+    $("signedInEmail").textContent = user.email || "";
+    $("roleMessage").textContent = user.uid === ADMIN_UID
+      ? "Admin account detected. Admin Dashboard is available below."
+      : "நீங்கள் Login செய்துள்ளீர்கள். இப்போது Service Booking செய்யலாம்.";
+    if (userProfile) {
+      $("customerName").value = userProfile.name || "";
+      $("customerPhone").value = userProfile.phone || "";
+    }
+  }
+
+  async function loadProfile(user) {
+    const ref = db.collection("users").doc(user.uid);
+    const snap = await ref.get();
+    if (snap.exists) return snap.data();
+    const newProfile = {
+      name: user.displayName || "",
+      email: user.email || "",
+      phone: "",
+      createdAt: firebase.firestore.FieldValue.serverTimestamp()
+    };
+    await ref.set(newProfile);
+    return newProfile;
+  }
+
+  $("registerBtn").addEventListener("click", async () => {
+    hideMessage("authMessage");
+    const name = $("registerName").value.trim();
+    const phone = $("registerPhone").value.trim();
+    const email = $("registerEmail").value.trim();
+    const password = $("registerPassword").value;
+    if (!name || !phone || !email || !password) return showMessage("authMessage", "Name, Mobile, Email, Password அனைத்தையும் நிரப்புங்கள்.", "error");
+    if (!/^[0-9+\-\s]{10,15}$/.test(phone)) return showMessage("authMessage", "சரியான Mobile Number உள்ளிடுங்கள்.", "error");
+    if (password.length < 6) return showMessage("authMessage", "Password குறைந்தது 6 எழுத்துகள் இருக்க வேண்டும்.", "error");
+    $("registerBtn").disabled = true;
+    try {
+      const result = await auth.createUserWithEmailAndPassword(email, password);
+      await result.user.updateProfile({ displayName: name });
+      const userData = {
+        name: name,
+        phone: phone,
+        email: email,
+        createdAt: firebase.firestore.FieldValue.serverTimestamp()
+      };
+      await db.collection("users").doc(result.user.uid).set(userData);
+      showMessage("authMessage", "Account வெற்றிகரமாக உருவாக்கப்பட்டது.", "success");
+    } catch (error) {
+      showMessage("authMessage", friendlyError(error), "error");
+    } finally {
+      $("registerBtn").disabled = false;
+    }
+  });
+
+  $("loginBtn").addEventListener("click", async () => {
+    hideMessage("authMessage");
+    const email = $("loginEmail").value.trim();
+    const password = $("loginPassword").value;
+    if (!email || !password) return showMessage("authMessage", "Email மற்றும் Password உள்ளிடுங்கள்.", "error");
+    $("loginBtn").disabled = true;
+    try {
+      await auth.signInWithEmailAndPassword(email, password);
+      showMessage("authMessage", "Login வெற்றிகரமாக முடிந்தது.", "success");
+    } catch (error) {
+      showMessage("authMessage", friendlyError(error), "error");
+    } finally {
+      $("loginBtn").disabled = false;
+    }
+  });
+
+  $("resetPasswordBtn").addEventListener("click", async () => {
+    const email = $("loginEmail").value.trim();
+    if (!email) return showMessage("authMessage", "Password reset செய்ய Login Email box-ல் Email உள்ளிடுங்கள்.", "error");
+    try {
+      await auth.sendPasswordResetEmail(email);
+      showMessage("authMessage", "Password reset link உங்கள் Email-க்கு அனுப்பப்பட்டுள்ளது.", "success");
+    } catch (error) {
+      showMessage("authMessage", friendlyError(error), "error");
+    }
+  });
+
+  $("logoutBtn").addEventListener("click", async () => {
+    try { await auth.signOut(); showMessage("authMessage", "Logout செய்யப்பட்டது.", "success"); }
+    catch (error) { showMessage("authMessage", friendlyError(error), "error"); }
+  });
+
+  $("bookingForm").addEventListener("submit", async (event) => {
+    event.preventDefault();
+    hideMessage("bookingMessage");
+    if (!currentUser) return showMessage("bookingMessage", "Booking செய்ய முதலில் Login செய்யுங்கள்.", "error");
+    const data = {
+      customerId: currentUser.uid,
+      customerName: $("customerName").value.trim(),
+      customerPhone: $("customerPhone").value.trim(),
+      deviceType: $("deviceType").value,
+      serviceType: $("serviceType").value,
+      issueDescription: $("issueDescription").value.trim(),
+      serviceAddress: $("serviceAddress").value.trim(),
+      preferredDate: $("preferredDate").value,
+      preferredTime: $("preferredTime").value,
+      status: "New",
+      createdAt: firebase.firestore.FieldValue.serverTimestamp(),
+      updatedAt: firebase.firestore.FieldValue.serverTimestamp()
+    };
+    if (Object.values(data).some(v => v === "")) return showMessage("bookingMessage", "அனைத்து Booking விவரங்களையும் நிரப்புங்கள்.", "error");
+    $("submitBookingBtn").disabled = true;
+    try {
+      const doc = await db.collection("serviceRequests").add(data);
+      $("bookingForm").reset();
+      if (profile) {
+        $("customerName").value = profile.name || currentUser.displayName || "";
+        $("customerPhone").value = profile.phone || "";
+      }
+      showMessage("bookingMessage", "Booking பதிவு செய்யப்பட்டது. Booking ID: " + doc.id, "success");
+      await loadMyBookings();
+      $("myBookingsArea").scrollIntoView({behavior:"smooth"});
+    } catch (error) {
+      showMessage("bookingMessage", friendlyError(error), "error");
+    } finally {
+      $("submitBookingBtn").disabled = false;
+    }
+  });
+
+  function safeText(value) {
+    return String(value == null ? "" : value).replace(/[&<>"']/g, ch => ({
+      "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;"
+    })[ch]);
+  }
+  function dateText(value) {
+    if (!value) return "—";
+    if (value.toDate) return value.toDate().toLocaleString("en-IN");
+    return safeText(value);
+  }
+  function bookingMarkup(id, data, adminMode) {
+    const fields = [
+      ["Customer", data.customerName],
+      ["Mobile", data.customerPhone],
+      ["Device", data.deviceType],
+      ["Service", data.serviceType],
+      ["Issue", data.issueDescription],
+      ["Address", data.serviceAddress],
+      ["Preferred Date", data.preferredDate],
+      ["Preferred Time", data.preferredTime],
+      ["Created", dateText(data.createdAt)]
+    ];
+    let html = '<article class="booking"><div class="row-between"><h3>' + safeText(data.deviceType || "Service Request") + '</h3><span class="status">' + safeText(data.status || "New") + '</span></div>';
+    html += '<p><small>Booking ID: ' + safeText(id) + '</small></p>';
+    fields.forEach(([label, value]) => {
+      if (value) html += '<p><strong>' + safeText(label) + ':</strong> ' + safeText(value) + '</p>';
+    });
+    if (adminMode) {
+      html += '<div class="field" style="margin-top:12px"><label for="status-' + safeText(id) + '">Update Status</label><select id="status-' + safeText(id) + '" data-booking-id="' + safeText(id) + '">';
+      STATUS_OPTIONS.forEach(status => {
+        html += '<option value="' + safeText(status) + '"' + ((data.status || "New") === status ? " selected" : "") + '>' + safeText(status) + '</option>';
+      });
+      html += '</select></div><div class="actions"><button class="btn primary save-status" data-booking-id="' + safeText(id) + '" type="button">Save Status</button></div>';
+    }
+    html += '</article>';
+    return html;
+  }
+
+  async function loadMyBookings() {
+    if (!currentUser) return;
+    const list = $("myBookingsList");
+    list.innerHTML = '<p class="muted">Loading bookings...</p>';
+    try {
+      const snap = await db.collection("serviceRequests")
+        .where("customerId", "==", currentUser.uid)
+        .get();
+      if (snap.empty) {
+        list.innerHTML = '<p class="muted">இன்னும் Booking இல்லை. மேலே உள்ள Book a Service பகுதியில் Booking செய்யலாம்.</p>';
+        return;
+      }
+      const docs = snap.docs.slice().sort((a,b) => {
+        const av = a.data().createdAt && a.data().createdAt.toMillis ? a.data().createdAt.toMillis() : 0;
+        const bv = b.data().createdAt && b.data().createdAt.toMillis ? b.data().createdAt.toMillis() : 0;
+        return bv - av;
+      });
+      list.innerHTML = docs.map(doc => bookingMarkup(doc.id, doc.data(), false)).join("");
+    } catch (error) {
+      list.innerHTML = '<p class="notice error">' + safeText(friendlyError(error)) + '</p>';
+    }
+  }
+
+  async function loadAdminBookings() {
+    if (!currentUser || currentUser.uid !== ADMIN_UID) return;
+    const list = $("adminBookingsList");
+    list.innerHTML = '<p class="muted">Loading all bookings...</p>';
+    try {
+      const snap = await db.collection("serviceRequests").get();
+      if (snap.empty) {
+        list.innerHTML = '<p class="muted">இதுவரை Booking எதுவும் இல்லை.</p>';
+        return;
+      }
+      const docs = snap.docs.slice().sort((a,b) => {
+        const av = a.data().createdAt && a.data().createdAt.toMillis ? a.data().createdAt.toMillis() : 0;
+        const bv = b.data().createdAt && b.data().createdAt.toMillis ? b.data().createdAt.toMillis() : 0;
+        return bv - av;
+      });
+      list.innerHTML = docs.map(doc => bookingMarkup(doc.id, doc.data(), true)).join("");
+      list.querySelectorAll(".save-status").forEach(button => {
+        button.addEventListener("click", async () => {
+          const id = button.getAttribute("data-booking-id");
+          const select = document.getElementById("status-" + id);
+          const newStatus = select.value;
+          button.disabled = true;
+          try {
+            await db.collection("serviceRequests").doc(id).update({
+              status: newStatus,
+              updatedAt: firebase.firestore.FieldValue.serverTimestamp()
+            });
+            showMessage("adminMessage", "Booking status updated: " + newStatus, "success");
+            await loadAdminBookings();
+          } catch (error) {
+            showMessage("adminMessage", friendlyError(error), "error");
+          } finally {
+            button.disabled = false;
+          }
+        });
+      });
+    } catch (error) {
+      list.innerHTML = '<p class="notice error">' + safeText(friendlyError(error)) + '</p>';
+    }
+  }
+
+  $("refreshBookingsBtn").addEventListener("click", loadMyBookings);
+  $("refreshAdminBtn").addEventListener("click", loadAdminBookings);
+
+  auth.onAuthStateChanged(async (user) => {
+    currentUser = user || null;
+    profile = null;
+    if (!user) {
+      setSignedInUI(null, null);
+      return;
+    }
+    try {
+      profile = await loadProfile(user);
+    } catch (error) {
+      showMessage("authMessage", "Login ஆனது. ஆனால் User Profile வாசிக்க/சேமிக்க முடியவில்லை: " + friendlyError(error), "error");
+      profile = { name: user.displayName || "", phone: "" };
+    }
+    setSignedInUI(user, profile);
+    await loadMyBookings();
+    if (user.uid === ADMIN_UID) await loadAdminBookings();
+  });
+
+  const today = new Date();
+  const localToday = new Date(today.getTime() - today.getTimezoneOffset() * 60000).toISOString().split("T")[0];
+  $("preferredDate").min = localToday;
+})();
+</script>
+</body>
+</html>
